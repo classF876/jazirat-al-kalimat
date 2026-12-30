@@ -1,0 +1,11 @@
+{
+  "name": "جزيرة الكلمات",
+  "short_name": "جزيرة الكلمات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#2f7d67",
+  "icons": []
+}
